@@ -1,0 +1,17 @@
+{
+  "name": "claude-wechat-bridge",
+  "version": "1.0.0",
+  "description": "WeChat to Claude bridge using iLink Bot protocol",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "login": "node src/index.js login"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "qrcode-terminal": "^0.12.0"
+  }
+}

@@ -1,0 +1,7 @@
+node_modules/
+.env
+.ghtoken
+src/gh-*.js
+src/netcheck*.js
+src/create-repo.js
+setup-github.ps1
